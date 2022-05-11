@@ -15,15 +15,15 @@ at the top, in the header, you have Home, Browse, Recommendations, Newsletter, C
 If you do not have an account you should click on "Register" after clicking on "Register" you will have a form that you need to fill out, after filling it out you click on the big button "Register", to Register. You will automatically be redirected to Log in, which you can put the requirements to log in. You can also access the "Log in" page at the top in the header. 
 
 # Fifth Feature
-
-
+Once clicked on log in you will have a screen that will verify you. The steps are, first you should scan the QR Code, which will guide you on what should be done. Afterwards you enter the code received and you enter it in the empty field and click on "Verify Code, I want to use 2FA" or you can click on the 
+"Cancel, I do not want to use 2FA".
 
 # Sixth Feature
-
+After confirming and validating you are finally logged in successfully to the website.
 
 
 # Seventh Feature
-After logging in you can officially start having access to the whole website. First off the main page is the "Browse" page. Once clicking on it you will have access to all of the items we sell on our website.
+Now you can officially start having access to the whole website. First off the main page is the "Browse" page. Once clicking on it you will have access to all of the items we sell on our website.
 
 # Eight Feature
 In this page you have the option to search for items, if you do not want to keep scrolling down, you click on the bar, enter the name you would like to search for, and click search or enter on your keyboard. If we do have the item it will show up, else it will simply be an empty page.
